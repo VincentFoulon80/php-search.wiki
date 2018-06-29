@@ -1,5 +1,3 @@
-# php-search wiki
-
-## Summary
+# Summary
 
 
