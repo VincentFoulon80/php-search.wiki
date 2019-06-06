@@ -138,3 +138,8 @@ There is a special type "_default" that can be defined for default tokenization,
 There is also a special kind of type named "datetime" that'll convert a value into a DateTime instance. The tokenization is by the way different, as you can see in the default configuration above.
 
 In the section, every type is defined as an associative array where the key is the name of the type and the value is a list of TokenizerInterface class. You can define your own tokenizers, and you can use the default ones that you can retrieve [here](https://github.com/VincentFoulon80/php-search/tree/master/Tokenizers).
+
+### Special types
+
+**_default :** Fallback type when a "_type" or "_type." is not known.
+**search :** Type used internally to tokenize search terms. If not configured, fallbacks to "_default"
