@@ -141,5 +141,5 @@ In the section, every type is defined as an associative array where the key is t
 
 ### Special types
 
-**_default :** Fallback type when a "_type" or "_type." is not known.
+**_default :** Fallback type when a "_type" or "_type." is not known.  
 **search :** Type used internally to tokenize search terms. If not configured, fallbacks to "_default"
