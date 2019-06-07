@@ -49,4 +49,29 @@ This line above will search the term "ipsum" through your documents, and will fe
 ## More about faceting
 
 To enable faceting into a field, you just need to use the "_filterable" parameter into your schema.  
-**NOTE :** Faceting needs rework so that you'll have results depending of your main search
+
+# Autocomplete search
+
+You can call a function that will try to autocomplete the last word of your search, it'll give you a list of possible values that you can display as autocomplete :
+
+```php
+$result = $engine->suggest("I'm se"); // will output an array like ["I'm searching", "I'm seeing"] considering that "searching" and "seeing" are tokens
+```
+
+# Clearing the cache
+
+This search engine use some heavy caching, if you need to force clear the cache you have this function:
+```php
+$engine->getIndex()->clearCache();
+```
+The engine will automatically clear its cache when updating data, so you won't have much reasons to do this manually.
+
+# Rebuilding the index
+
+If for some reason you have to update every documents (for example because you changed the schema or the types or an update added some new features that requires you to rebuild your index) you can call a function that will reindex every stored documents:
+
+```php
+$errors = $engine->getIndex()->rebuild(); // you can then take the result and check if the array is empty
+```
+
+**Be careful when using this function !** You'll need to set your max execution time to a huge value if your index contains thousands of documents. The process can take time so don't worry if the page is loading for a long time.
