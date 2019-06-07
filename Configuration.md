@@ -1,3 +1,5 @@
+# Basic Configuration
+
 You can configure the search engine by giving an array as the first parameter of the constructor:
 
 ```php
@@ -12,7 +14,8 @@ $default = [
         "var_dir" => $_SERVER['DOCUMENT_ROOT'].DIRECTORY_SEPARATOR."var",
         "index_dir" => DIRECTORY_SEPARATOR."engine".DIRECTORY_SEPARATOR."index",
         "documents_dir" => DIRECTORY_SEPARATOR."engine".DIRECTORY_SEPARATOR."documents",
-        "cache_dir" => DIRECTORY_SEPARATOR."engine".DIRECTORY_SEPARATOR."cache"
+        "cache_dir" => DIRECTORY_SEPARATOR."engine".DIRECTORY_SEPARATOR."cache",
+        "fuzzy_cost" => 1
     ],
     "schemas" => [
         "example-post" => [
@@ -86,6 +89,7 @@ This section defines the engine's parameters, such as working directories.
 - `index_dir`: The index subdirectory name where the index will be built
 - `documents_dir`:  the documents subdirectory where every documents will be stored
 - `cache_dir`: the cache subdirectory. be sure that there'll be nothing else than the engine's cache file in this subdirectory.
+- `fuzzy_cost`: The cost of the fuzzy searching's approximate function. The number represents how many characters the user can misstype, see examples [on release note 0.5](https://github.com/VincentFoulon80/php-search/releases/tag/0.5)
 
 ## The "schemas" section
 
