@@ -9,3 +9,5 @@
     - [Autocomplete search](https://github.com/VincentFoulon80/php-search/wiki/Usage#autocomplete-search)
     - [Clearing the cache](https://github.com/VincentFoulon80/php-search/wiki/Usage#clearing-the-cache)
     - [Rebuilding the index](https://github.com/VincentFoulon80/php-search/wiki/Usage#rebuilding-the-index)
+- [Development](https://github.com/VincentFoulon80/php-search/wiki/Development)
+    - [Create your own Tokenizers](https://github.com/VincentFoulon80/php-search/wiki/Development#create-your-own-tokenizers)
