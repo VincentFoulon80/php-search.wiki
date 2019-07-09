@@ -85,7 +85,7 @@ $default = [
 
 This section defines the engine's parameters, such as working directories.
 
-- `var_dir': The root directory where the engine's files will be created.
+- `var_dir`: The root directory where the engine's files will be created.
 - `index_dir`: The index subdirectory name where the index will be built
 - `documents_dir`:  the documents subdirectory where every documents will be stored
 - `cache_dir`: the cache subdirectory. be sure that there'll be nothing else than the engine's cache file in this subdirectory.
