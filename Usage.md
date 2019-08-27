@@ -50,6 +50,21 @@ This line above will search the term "ipsum" through your documents, and will fe
 
 To enable faceting into a field, you just need to use the "_filterable" parameter into your schema.  
 
+# Using QueryBuilder to help create queries
+
+Since version 0.6 you are able to use the QueryBuilder and its functions to simplify the creation of your queries. You can insert a QueryBuilder object as the first parameter of the search function, and the engine will handle it for you. Here's an example of Query Builder's usage:
+```php
+<?php
+use VFou\Search\Query\QueryBuilder;
+
+$qb = new QueryBuilder("some search string"); // create the queryBuilder with a set search string
+$qb->addExactSearch("year", 2019); // Search exactly the term "2019" into the "year" field
+$qb->addFieldSearch("author", "Vincent"); // Regular search on the single field "author"
+$qb->orderBy("title", "ASC"); // order the results by the title
+$qb->addFacet("category"); // ask to display the "Category" facet
+$results = $engine->search($qb); // execute the query
+```
+
 # Autocomplete search
 
 You can call a function that will try to autocomplete the last word of your search, it'll give you a list of possible values that you can display as autocomplete :
