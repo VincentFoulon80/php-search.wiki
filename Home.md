@@ -1,5 +1,8 @@
 # Summary
 
+- [Features](https://github.com/VincentFoulon80/php-search/wiki/Features)
+    -[Feature List](https://github.com/VincentFoulon80/php-search/wiki/Features#feature-list)
+    -[Things to do](https://github.com/VincentFoulon80/php-search/wiki/Features#things-to-do)
 - [Configuration](https://github.com/VincentFoulon80/php-search/wiki/Configuration)
     - [Basic Configuration](https://github.com/VincentFoulon80/php-search/wiki/Configuration#basic-configuration)
     - [Configuring the search engine](https://github.com/VincentFoulon80/php-search/wiki/Configuration#configuring-the-search-engine)
