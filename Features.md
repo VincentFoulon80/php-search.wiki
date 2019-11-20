@@ -11,6 +11,6 @@
 - Some strong [caching system](https://en.wikipedia.org/wiki/Cache_(computing)) to improve performances of already performed queries ([You can still clear it at any time if needed](https://github.com/VincentFoulon80/php-search/wiki/Usage#clearing-the-cache))
 - A simple [QueryBuilder](https://github.com/VincentFoulon80/php-search/wiki/Usage#using-querybuilder-to-help-create-queries) to help you create queries faster with a more readable code
 
-# Things to do
+# TODO List
 - Improve the search with AND / OR operands
 - Allowing fields to be searched with "greater than" and "lesser than" conditions
