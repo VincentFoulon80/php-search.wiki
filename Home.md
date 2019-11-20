@@ -2,7 +2,7 @@
 
 - [Features](https://github.com/VincentFoulon80/php-search/wiki/Features)
     - [Feature List](https://github.com/VincentFoulon80/php-search/wiki/Features#feature-list)
-    - [TODO List](https://github.com/VincentFoulon80/php-search/wiki/Features#things-to-do)
+    - [TODO List](https://github.com/VincentFoulon80/php-search/wiki/Features#todo-list)
 - [Configuration](https://github.com/VincentFoulon80/php-search/wiki/Configuration)
     - [Basic Configuration](https://github.com/VincentFoulon80/php-search/wiki/Configuration#basic-configuration)
     - [Configuring the search engine](https://github.com/VincentFoulon80/php-search/wiki/Configuration#configuring-the-search-engine)
