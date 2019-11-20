@@ -62,6 +62,8 @@ $qb->addExactSearch("year", 2019); // Search exactly the term "2019" into the "y
 $qb->addFieldSearch("author", "Vincent"); // Regular search on the single field "author"
 $qb->orderBy("title", "ASC"); // order the results by the title
 $qb->addFacet("category"); // ask to display the "Category" facet
+$qb->setLimit(12); // You want to retrieve 12 items
+$qb->setOffset(3); // you want to skip the 3 first items
 $results = $engine->search($qb); // execute the query
 ```
 
