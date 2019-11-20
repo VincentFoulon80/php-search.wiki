@@ -93,6 +93,7 @@ This section defines the engine's parameters, such as working directories.
 - `documents_dir`:  the documents subdirectory where every documents will be stored
 - `cache_dir`: the cache subdirectory. be sure that there'll be nothing else than the engine's cache file in this subdirectory.
 - `fuzzy_cost`: The cost of the fuzzy searching's approximate function. The number represents how many characters the user can misstype, see examples [on release note 0.5](https://github.com/VincentFoulon80/php-search/releases/tag/0.5)
+- `serializableObjects`: This is a list of FQDN classes as key and a closure as value that allows Objects to be serialized in the index. Be sure to return a string or a number from this closure, with the most accurate representation of your object (because it can be used in a search query). Only DateTime objects are natively supported for now.
 
 ## The "schemas" section
 
