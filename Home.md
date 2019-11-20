@@ -11,6 +11,6 @@
     - [Clearing the cache](https://github.com/VincentFoulon80/php-search/wiki/Usage#clearing-the-cache)
     - [Rebuilding the index](https://github.com/VincentFoulon80/php-search/wiki/Usage#rebuilding-the-index)
 - [Troubleshooting](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting)
-    - [v0.6.1](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting#v061)
+    - [v0.6](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting#v061)
 - [Development](https://github.com/VincentFoulon80/php-search/wiki/Development)
     - [Create your own Tokenizers](https://github.com/VincentFoulon80/php-search/wiki/Development#create-your-own-tokenizers)
