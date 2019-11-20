@@ -105,7 +105,7 @@ finally, the configuration of a field is also an associative array, here's the l
 - `_type`: the type of the field, this can be any values, you can customize the behavior of a type with the "types" section below. There is two special values "list" and "array" that we'll see below.
 - `_type.`: the subtype of the field, required when the type is 'list'. This will define the type of the items in the list. (e.g. '_list'=>'list','_list.'=>'date' will define the field as a list of dates).
 - `_indexed`: boolean that say to the engine if the field need to be count in the indexation. If set to false, the field will be stored in the document but you will not be able to search something in this field.
-- `_filterable`: (coming soon) optionnal boolean (default: false) that'll add to the index the possibility to filter by the values of these fields. Useful for researching into a specific category.
+- `_filterable`: optionnal boolean (default: false) that'll add to the index the possibility to filter by the values of these fields. Useful for researching into a specific category. (in short: enables faceting for this field)
 - `_boost`: float value that'll be used for determining the score of a document. the more you'll boost a field, the more the values in it will count into the final score.
 - `_array`: special parameter required if the type or the subtype of the field is "array". see below for more information about the special type 'array'
 
