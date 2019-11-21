@@ -14,3 +14,4 @@
 
 # TODO List
 - Improve the search with AND / OR operands
+- Add a "not" operand to the search
