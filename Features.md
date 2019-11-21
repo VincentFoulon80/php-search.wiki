@@ -14,4 +14,3 @@
 
 # TODO List
 - Improve the search with AND / OR operands
-- Allowing fields to be searched with "greater than" and "lesser than" conditions
