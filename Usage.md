@@ -50,9 +50,11 @@ This line above will search the term "ipsum" through your documents, and will fe
 
 To enable faceting into a field, you just need to use the "_filterable" parameter into your schema.  
 
-# Using QueryBuilder to help create queries
+# Using QueryBuilder and QuerySegment to help create queries
 
-Since version 0.6 you are able to use the QueryBuilder and its functions to simplify the creation of your queries. You can insert a QueryBuilder object as the first parameter of the search function, and the engine will handle it for you. Here's an example of Query Builder's usage:
+Since version 0.6 you are able to use the QueryBuilder and its functions to simplify the creation of your queries. You can insert a QueryBuilder object as the first parameter of the search function, and the engine will handle it for you. 
+(Note that using QueryBuilder to build queries is deprecated and will be removed in 1.0. Use QuerySegment instead)
+Here's an example of Query Builder's usage:
 ```php
 <?php
 use VFou\Search\Query\QueryBuilder;
@@ -65,6 +67,29 @@ $qb->addFacet("category"); // ask to display the "Category" facet
 $qb->setLimit(12); // you want to retrieve 12 items
 $qb->setOffset(3); // you want to skip the 3 first items
 $results = $engine->search($qb); // execute the query
+```
+
+Since 0.7, QuerySegment is introduced to the project. This class contains many static methods that can be nested to one another to create advanced queries.
+Here's an example:
+```php
+use VFou\Search\Query\QuerySegment;
+
+$seg = QuerySegment::and(
+    QuerySegment::not(QuerySegment::exactSearch('genre','Drama')),
+    QuerySegment::or(
+        QuerySegment::exactSearch('year',"2011"),
+        QuerySegment::and(
+            QuerySegment::greaterSearch('rating',"8"),
+            QuerySegment::exactSearch('author','nobody')
+        )
+    )
+);
+```
+QuerySegment also provide a `debug` static method that converts a segment to a human readable string query:
+`-genre:"Drama" AND ( year:"2011" OR ( rating>:"8" AND author:"nobody"))`
+QuerySegment's `and` and `or` methods allow you to provide as many QuerySegments as you like in parameters, or you can provide it with an array of your QuerySegments if you prefer like this. Next you'll create your QueryBuilder with your search string as first parameter and your QuerySegment as second parameter:
+```php
+$query = new QueryBuilder($search, $seg);
 ```
 
 # Autocomplete search
