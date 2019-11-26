@@ -10,8 +10,7 @@
 - A basic [Autocompletion](https://github.com/VincentFoulon80/php-search/wiki/Usage#autocomplete-search) system
 - Some strong [caching system](https://en.wikipedia.org/wiki/Cache_(computing)) to improve performances of already performed queries ([You can still clear it at any time if needed](https://github.com/VincentFoulon80/php-search/wiki/Usage#clearing-the-cache))
 - A simple [QueryBuilder](https://github.com/VincentFoulon80/php-search/wiki/Usage#using-querybuilder-to-help-create-queries) to help you create queries faster with a more readable code
-- Possibility to search exact values on specific fields, or do a regular search on them (see [QueryBuilder](https://github.com/VincentFoulon80/php-search/wiki/Usage#using-querybuilder-to-help-create-queries) for more informations.
+- Possibility to search exact values on specific fields, or do a regular search on them (see [QueryBuilder ans QuerySegment](https://github.com/VincentFoulon80/php-search/wiki/Usage#using-querybuilder-to-help-create-queries) for more informations.
 
-# TODO List
-- Improve the search with AND / OR operands
-- Add a "not" operand to the search
+# 1.0 TODO List
+- Connect results tokens so the engine can suggest similar documents
