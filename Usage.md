@@ -87,8 +87,8 @@ $seg = QuerySegment::and(
     )
 );
 ```
-QuerySegment also provide a `debug` static method that converts a segment to a human readable string query:
-`-genre:"Drama" AND ( year:"2011" OR ( rating>:"8" AND author:"nobody"))`
+QuerySegment also provide a `debug` static method that converts a segment to a human readable string query:  
+`-genre:"Drama" AND ( year:"2011" OR ( rating>:"8" AND author:"nobody"))`  
 QuerySegment's `and` and `or` methods allow you to provide as many QuerySegments as you like in parameters, or you can provide it with an array of your QuerySegments if you prefer like this.  
 Next you'll create your QueryBuilder with your search string as first parameter and your QuerySegment as second parameter:
 ```php
