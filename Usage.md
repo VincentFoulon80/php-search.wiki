@@ -52,8 +52,10 @@ To enable faceting into a field, you just need to use the "_filterable" paramete
 
 # Using QueryBuilder and QuerySegment to help create queries
 
-Since version 0.6 you are able to use the QueryBuilder and its functions to simplify the creation of your queries. You can insert a QueryBuilder object as the first parameter of the search function, and the engine will handle it for you. 
-(Note that using QueryBuilder to build queries is deprecated and will be removed in 1.0. Use QuerySegment instead)
+Since version 0.6 you are able to use the QueryBuilder and its functions to simplify the creation of your queries. You can insert a QueryBuilder object as the first parameter of the search function, and the engine will handle it for you.
+ 
+**Note: Using QueryBuilder to build queries is deprecated and will be removed in 1.0. Use QuerySegment (see below) to build queries and QueryBuilder to complete with the limit, offset, facets and order.**
+
 Here's an example of Query Builder's usage:
 ```php
 <?php
