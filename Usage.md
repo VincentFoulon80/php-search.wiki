@@ -122,4 +122,4 @@ If for some reason you have to update every documents (for example because you c
 $errors = $engine->getIndex()->rebuild(); // you can then take the result and check if the array is empty
 ```
 
-**Be careful when using this function ! Backup your documents folder in case something went wrong !** You'll need to set your max execution time to a huge value if your index contains thousands of documents. The process can take time so don't worry if the page is loading for a long time. This function can lose your documents or data if interrupted abruptly or if your configuration is broken.
+**Be careful when using this function ! Backup your documents folder in case something go wrong !** You'll need to set your max execution time to a huge value if your index contains thousands of documents. The process can take time so don't worry if the page is loading for a long time. This function can lose your documents or data if interrupted abruptly or if your configuration is broken.
