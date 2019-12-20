@@ -13,5 +13,5 @@
 - Possibility to search exact values on specific fields, or do a regular search on them (see [QueryBuilder and QuerySegment](https://github.com/VincentFoulon80/php-search/wiki/Usage#using-querybuilder-and-querysegment-to-help-create-queries) for more informations.
 
 # 1.0 TODO List
-- Adding Tokenizers that filter common words (like "the", "this", "a","in", etc...)
+- Adding Tokenizers that filter common words (like "the", "this", "a","in", etc...) **(DONE)**
 - Connect results tokens so the engine can suggest similar documents
