@@ -14,4 +14,4 @@
 
 # 1.0 TODO List
 - Adding Tokenizers that filter stop words (like "the", "this", "a","in", etc...) **(DONE)**
-- Connect results tokens so the engine can suggest similar documents
+- Connect results tokens so the engine can suggest similar documents **(DONE)**
