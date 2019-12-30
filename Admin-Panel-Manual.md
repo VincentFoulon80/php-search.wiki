@@ -46,7 +46,7 @@ There is also a configuration section that'll show the engine's configuration an
 This page contains a bunch of fields that allows you to search in the current index.
 
 - The facet field is a comma-separated list of the facets you want to load.  
-- The [Connex Search](https://github.com/VincentFoulon80/php-search/wiki/Features#what-is-the-connex-feature-) adds a section at the end of the documents where he'll display his findings
+- The [Connex Search](https://github.com/VincentFoulon80/php-search/wiki/Features#what-is-the-connex-search-) adds a section at the end of the documents where he'll display his findings
 
 ![Example of Facet Search](images/adm-panel-query-facets.png)
 
