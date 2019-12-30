@@ -68,7 +68,7 @@ $qb->orderBy("title", "ASC"); // order the results by the title
 $qb->addFacet("category"); // ask to display the "Category" facet
 $qb->setLimit(12); // you want to retrieve 12 items
 $qb->setOffset(3); // you want to skip the 3 first items
-$qb->enableConnex(); // enables the connex feature (see feature list for more informations)
+$qb->enableConnex(); // enables the connex search (see feature list for more informations)
 $results = $engine->search($qb); // execute the query
 ```
 

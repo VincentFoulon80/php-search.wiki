@@ -11,9 +11,9 @@
 - Some strong [caching system](https://en.wikipedia.org/wiki/Cache_(computing)) to improve performances of already performed queries ([You can still clear it at any time if needed](https://github.com/VincentFoulon80/php-search/wiki/Usage#clearing-the-cache))
 - A simple [QueryBuilder](https://github.com/VincentFoulon80/php-search/wiki/Usage#using-querybuilder-and-querysegment-to-help-create-queries) to help you create queries faster with a more readable code
 - Possibility to search exact values on specific fields, or do a regular search on them (see [QueryBuilder and QuerySegment](https://github.com/VincentFoulon80/php-search/wiki/Usage#using-querybuilder-and-querysegment-to-help-create-queries) for more informations.
-- Possibility to search for documents that have content shared between your current result via the Connex Feature (see below)
+- Possibility to search for documents that have content shared between your current result via the Connex Search (see below)
 
-# What is the Connex Feature ?
+# What is the Connex Search ?
 
 The purpose of this feature is to try to find documents or tokens that have common subjects of the best documents found in the current search.
 
@@ -32,7 +32,3 @@ After this, the engine will keep the 20 *(configurable)* best tokens (excluding 
 The feature will keep the 10 *(configurable)* best documents, excluding those returned into the regular search.
 
 **The search engine will then return you 20 tokens (with their respecting scores) and 10 movies related to space and sci-fi content**
-
-# 1.0 TODO List
-- Adding Tokenizers that filter stop words (like "the", "this", "a","in", etc...) **(DONE)**
-- Connect results tokens so the engine can suggest similar documents **(DONE)**

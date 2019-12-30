@@ -2,7 +2,7 @@
 
 - [Features](https://github.com/VincentFoulon80/php-search/wiki/Features)
     - [Feature List](https://github.com/VincentFoulon80/php-search/wiki/Features#feature-list)
-    - [What is the Connex Feature ?](https://github.com/VincentFoulon80/php-search/wiki/Features#what-is-the-connex-feature-)
+    - [What is the Connex Search ?](https://github.com/VincentFoulon80/php-search/wiki/Features#what-is-the-connex-search-)
     - [1.0 TODO List](https://github.com/VincentFoulon80/php-search/wiki/Features#10-todo-list)
 - [Configuration](https://github.com/VincentFoulon80/php-search/wiki/Configuration)
     - [Basic Configuration](https://github.com/VincentFoulon80/php-search/wiki/Configuration#basic-configuration)
