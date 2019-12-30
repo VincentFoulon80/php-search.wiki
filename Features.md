@@ -21,7 +21,7 @@ The purpose of this feature is to try to find documents or tokens that have comm
 *Note : you can skip the non-bold text if you don't want to know the technical part of the feature*
 
 **You are searching "Star Wars". The search engine will give you the movies you search for.**
-With the connex feature enabled, the engine will take every tokens and associated score from your results: 
+With the connex search enabled, the engine will take every tokens and associated score from your results: 
 - at minimum the 3 *(configurable)* first documents
 - every document that matches a threshold of 90% *(configurable)* of the max score
 - maximum 10 *(configurable)* documents (if there are more documents with a score >threshold)
