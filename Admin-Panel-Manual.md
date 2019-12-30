@@ -1,4 +1,4 @@
-# **Warning : This panel does not handle any security by itself. If you use it, it's up to you to prevent the public from accessing it !**
+# ⚠️ **Warning : This panel does not handle any security by itself. If you use it, it's up to you to prevent the public from accessing it !**
 
 # Setup
 
