@@ -20,7 +20,9 @@ $admin = new AdminPanel();
 echo $admin->run();
 ```
 
-the AdminPanel's constructor accept as first parameter the same config array as you may use to instanciate the Engine, and you'll want to pass it if you have customized schemas. (or else the panel will not work properly).
+The AdminPanel's constructor accept as first parameter the same config array as you may use to instanciate the Engine, and you'll want to pass it if you have customized schemas. (or else the panel will not work properly).
+
+Admin Panel's run function takes two parameters, $uri and $baseUrl. The first one override the auto handling of url and let your app decide what url you want the panel to display. The second parameter changes the base of every generated url on the panel. These parameters are meant to be used if you want to integrate it into a framework for example.
 
 # Panel Tour
 
