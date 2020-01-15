@@ -17,6 +17,7 @@
     - [Setup](https://github.com/VincentFoulon80/php-search/wiki/Admin-Panel-Manual#setup)
     - [Panel Tour](https://github.com/VincentFoulon80/php-search/wiki/Admin-Panel-Manual#panel-tour)
 - [Troubleshooting](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting)
+    - [need help ?](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting#need-help-)
     - [v0.6](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting#v061)
 - [Development](https://github.com/VincentFoulon80/php-search/wiki/Development)
     - [Create your own Tokenizers](https://github.com/VincentFoulon80/php-search/wiki/Development#create-your-own-tokenizers)
