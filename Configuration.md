@@ -24,7 +24,7 @@ $default = [
             'limitDocs' => 10
         ],
         "serializableObjects" => [
-            DateTime::class => function($datetime) { return $datetime->format(DATE_ATOM); }
+            DateTime::class => function($datetime) { /** @var DateTime $datetime */ return $datetime->getTimestamp(); }
         ]
     ],
     "schemas" => [
