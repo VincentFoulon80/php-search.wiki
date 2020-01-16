@@ -99,7 +99,8 @@ This section defines the engine's parameters, such as working directories.
 - `index_dir`: The index subdirectory name where the index will be built
 - `documents_dir`:  the documents subdirectory where every documents will be stored
 - `cache_dir`: the cache subdirectory. be sure that there'll be nothing else than the engine's cache file in this subdirectory.
-- `fuzzy_cost`: The cost of the fuzzy searching's approximate function. The number represents how many characters the user can misstype, see examples [on release note 0.5](https://github.com/VincentFoulon80/php-search/releases/tag/0.5)
+- `fuzzy_cost`: The cost of the fuzzy searching's approximate function. The number represents how many characters the user can misstype, see examples [on release note 0.5](https://github.com/VincentFoulon80/php-search/releases/tag/0.5)  
+    note: Greater is more CPU-intensive and too much won't help find accurately
 - `connex`: (since 1.0) [Connex Search](https://github.com/VincentFoulon80/php-search/wiki/Features#what-is-the-connex-search-) configuration. This is an array of the following values:
     - `threshold`: (percentage 0-1) Every document with a score that matches this threshold will be included to the connex search
     - `min`: Minimum number of documents that will be internally included into the connex search
