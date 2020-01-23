@@ -62,8 +62,8 @@ Here's an example of Query Builder's usage:
 use VFou\Search\Query\QueryBuilder;
 
 $qb = new QueryBuilder("some search string"); // create the queryBuilder with a set search string
-$qb->addExactSearch("year", 2019); // REMOVED IN 1.0 Search exactly the term "2019" into the "year" field
-$qb->addFieldSearch("author", "Vincent"); // REMOVED IN 1.0 Regular search on the single field "author"
+// REMOVED IN 1.0 SEE BELOW $qb->addExactSearch("year", 2019); Search exactly the term "2019" into the "year" field
+// REMOVED IN 1.0 SEE BELOW $qb->addFieldSearch("author", "Vincent"); Regular search on the single field "author"
 $qb->orderBy("title", "ASC"); // order the results by the title
 $qb->addFacet("category"); // ask to display the "Category" facet
 $qb->setLimit(12); // you want to retrieve 12 items
