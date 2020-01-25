@@ -21,3 +21,6 @@
     - [v0.6](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting#v061)
 - [Development](https://github.com/VincentFoulon80/php-search/wiki/Development)
     - [Create your own Tokenizers](https://github.com/VincentFoulon80/php-search/wiki/Development#create-your-own-tokenizers)
+- [Functions Flow](https://github.com/VincentFoulon80/php-search/wiki/Functions-flow)
+    - [Update](https://github.com/VincentFoulon80/php-search/wiki/Functions-flow#Update)
+    - [Search](https://github.com/VincentFoulon80/php-search/wiki/Functions-flow#Search)
