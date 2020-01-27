@@ -1,6 +1,6 @@
 # need help ?
 
-- If you have encountered a bug, please create an [issue](https://github.com/VincentFoulon80/php-search/issues)
+- If you have encountered a bug, or if you want to suggest a feature, please create an [issue](https://github.com/VincentFoulon80/php-search/issues)
 - If you have troubles setting up the library and want some assistance, you can contact me by email : `sup dot vfoulon at gmail com`
 
 # v0.6
