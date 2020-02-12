@@ -16,6 +16,8 @@
 - [Admin Panel Manual](https://github.com/VincentFoulon80/php-search/wiki/Admin-Panel-Manual)
     - [Setup](https://github.com/VincentFoulon80/php-search/wiki/Admin-Panel-Manual#setup)
     - [Panel Tour](https://github.com/VincentFoulon80/php-search/wiki/Admin-Panel-Manual#panel-tour)
+- [Tips](https://github.com/VincentFoulon80/php-search/wiki/Tips)
+    - [Getting Better Results](https://github.com/VincentFoulon80/php-search/wiki/Tips#getting-better-results)
 - [Troubleshooting](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting)
     - [need help ?](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting#need-help-)
     - [v0.6](https://github.com/VincentFoulon80/php-search/wiki/Troubleshooting#v061)
