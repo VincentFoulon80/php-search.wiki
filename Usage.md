@@ -103,7 +103,7 @@ $query = new QueryBuilder($search, $seg);
 
 The engine provides two functions to do autocompletion : `suggestField` and `suggestToken`:
 
-`suggestField` will try to autocomplete a specific field of your schema. A third boolean parameter can be provided so the engine will wrap your input with span tags in the results.
+`suggestField` will try to autocomplete a specific field of your schema. A third parameter can be provided so the engine will wrap your input with span tags in the results. if this third parameter is just `true`, there will just be a span. if the parameter is any string, they will be a span with a class containing the string input.
 ```php
 $result = $engine->suggestField('title', 'example'); // will search for titles having "example" inside.
 ```
