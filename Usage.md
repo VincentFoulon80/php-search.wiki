@@ -101,10 +101,17 @@ $query = new QueryBuilder($search, $seg);
 
 # Autocomplete search
 
-You can call a function that will try to autocomplete the last word of your search, it'll give you a list of possible values that you can display as autocomplete :
+The engine provides two functions to do autocompletion : `suggestField` and `suggestToken`:
+
+`suggestField` will try to autocomplete a specific field of your schema. A third boolean parameter can be provided so the engine will wrap your input with span tags in the results.
+```php
+$result = $engine->suggestField('title', 'example'); // will search for titles having "example" inside.
+```
+
+`suggestToken` will instead try to autocomplete the last word of your search. (this function was called `suggest` before version 1.1.0)
 
 ```php
-$result = $engine->suggest("I'm se"); // will output an array like ["I'm searching", "I'm seeing"] considering that "searching" and "seeing" are tokens
+$result = $engine->suggestToken("I'm se"); // will output an array like ["I'm searching", "I'm seeing"] considering that "searching" and "seeing" are tokens
 ```
 
 # Clearing the cache
